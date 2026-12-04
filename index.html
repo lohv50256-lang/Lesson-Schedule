@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson Schedule</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kavoon&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Praise&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <header class="top-header">
+            <img src="image 2.png" alt="" class="autumn-decor">
+            <h1>Lesson Schedule</h1>
+            <img src="image 3.png" alt="" class="autumn-decor">
+        </header>
+
+        <div id="schedule">
+            <div class="dotw">
+                <h2>DAYS OF THE WEEK</h2>
+                <ul id="days">
+                    <li>Monday</li>
+                    <li>Tuesday</li>
+                    <li>Wednesday</li>
+                    <li>Thursday</li>
+                    <li>Friday</li>
+                </ul>
+            </div>
+
+            <div id="schedule-details">
+                <h2 id="day-title">Thursday</h2>
+                <ul id="classes"></ul>
+
+                <div id="add-class">
+                    <h3>Add a subject</h3>
+                    <input type="text" id="new-class" placeholder="Name of the subject">
+                    <button id="add-class-button">Add a subject</button>
+                </div>
+
+                <div id="homework">
+                    <h3>Add homework</h3>
+                    <ul id="homework-list"></ul>
+                    <select id="subject-select">
+                        <option value="" disabled selected>Choose a subject</option>
+                    </select>
+                    <input type="text" id="new-homework" placeholder="What’s you homework?">
+                    <button id="add-homework">Add homework</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
