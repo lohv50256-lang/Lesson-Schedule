@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kavoon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Praise&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #D4AA92;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.page-wrapper {
+    width: 100%;
+    max-width: 1240px;
+}
+
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.autumn-decor {
+    max-height: 90px;
+    width: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+h1 {
+    font-size: 56px;
+    text-align: center;
+    color: #874727;
+    margin: 0;
+    font-family: 'Kavoon', cursive;
+    -webkit-text-stroke: 1.5px #3B1E10;
+    letter-spacing: 1px;
+}
+
+#schedule {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+
+.dotw {
+    width: 245px;
+    flex-shrink: 0;
+    background-color: #C88456;
+    border-radius: 26px;
+    padding: 22px 18px 28px;
+}
+
+.dotw h2 {
+    font-family: 'Praise', cursive;
+    color: #6B331A;
+    font-size: 32px;
+    text-align: center;
+    margin: 0 0 18px 0;
+    letter-spacing: 0.5px;
+}
+
+#days {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#days li {
+    font-family: 'Praise', cursive;
+    font-size: 30px;
+    color: #5C2812;
+    background-color: #DC7633;
+    border-radius: 10px;
+    padding: 8px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s ease;
+    user-select: none;
+}
+
+#days li:hover {
+    background-color: #C86322;
+}
+
+#days li.active {
+    background-color: #6E3B26;
+    color: #F6DEC8;
+}
+
+
+#schedule-details {
+    flex: 1;
+    min-width: 0;
+}
+
+#day-title {
+    font-family: 'Praise', cursive;
+    color: #D87A34;
+    font-size: 40px;
+    margin: 0 0 8px 0;
+    -webkit-text-stroke: 0.8px #6B331A;
+}
+
+#classes,
+#homework-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px 0;
+}
+
+#classes li,
+#homework-list li {
+    font-family: 'Praise', cursive;
+    color: #6E3B26;
+    font-size: 30px;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h3 {
+    color: #DC7633;
+    font-family: 'Praise', cursive;
+    font-size: 44px;
+    font-weight: 400;
+    margin: 10px 0 14px 0;
+    -webkit-text-stroke: 0.8px #6B331A;
+}
+
+#add-class,
+#homework {
+    margin-bottom: 24px;
+}
+
+input,
+select {
+    display: block;
+    width: 100%;
+    color: #6E3B26;
+    background-color: #FFFFFF;
+    font-family: 'Kavoon', cursive;
+    font-size: 20px;
+    border: 1.5px solid #6E3B26;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+    outline: none;
+}
+
+input::placeholder {
+    color: #7D462E;
+    opacity: 0.9;
+}
+
+option {
+    color: #6E3B26;
+    background-color: #FFFFFF;
+    font-family: 'Kavoon', cursive;
+}
+
+button {
+    background-color: #6E3B26;
+    color: #FFFFFF;
+    font-family: 'Kavoon', cursive;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 22px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #552B1A;
+}
+
+#homework-list input[type="checkbox"] {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    accent-color: #6E3B26;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    #schedule {
+        flex-direction: column;
+    }
+
+    .dotw {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .autumn-decor {
+        max-height: 60px;
+    }
+}
